@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.npm/
+.npmrc
+*.log
+coverage/
+.next/
+*.pid
+
+# Package managers
+# NOT: package-lock.json VEYA yarn.lock commitlenir, ignore etme!
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Env & secrets (hem kök, hem alt klasörler)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.pid
+*.seed
