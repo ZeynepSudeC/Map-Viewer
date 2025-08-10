@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@ant-design/icons": "^6.0.0",
+    "antd": "^5.26.6",
+    "dotenv": "^17.2.1",
+    "framer-motion": "^12.23.9",
+    "leaflet.heat": "^0.2.0",
+    "leaflet.markercluster": "^1.5.3",
+    "overlapping-marker-spiderfier-leaflet": "^0.2.7",
+    "react-draggable": "^4.5.0",
+    "react-leaflet-markercluster": "^5.0.0-rc.0",
+    "react-map-gl": "^8.0.4",
+    "tailwindcss": "^4.1.11"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  }
+}
